@@ -1,0 +1,148 @@
+body {
+ background-color: #f0f0f0 ;
+ font-family: Arial, sans-serif;
+ text-align: center;
+ padding: 30px;
+}
+h1   {  
+    color: green;
+    font-size: 40px;
+}
+
+p {
+   color: #444444;
+font-size: 20px;
+}
+
+.products {
+   display:flex ;
+   justify-content: center;
+   gap: 20px;
+   flex-wrap: wrap;
+margin-top: 30px;
+}
+
+.card {
+background-color: white;
+width: 200px;
+padding: 20px;
+border-radius: 15px;
+box-shadow: 0 4px 10px gray;
+}
+
+.card h3 {
+    color: green;
+}
+.card p {
+    font-size: 16px;
+}
+.card h4 {
+  color: orange;
+}
+.whatsapp-btn {
+       display: inline;
+       background-color: #25d366;
+       color: white;
+       padding: 12px 25px;
+       text-decoration: none;
+       border-radius: 8px;
+       font-size: 18px;
+       font-weight: bold;
+       margin-top: 20px ;
+}
+/* Abhishek Dairy New Design */
+
+body {
+    background: #fffdf5;
+    font-family: Arial, sans-serif;
+    padding: 15px;
+    margin: 0;
+}
+
+h1 {
+    color: #176b3a;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+p {
+    color: #444;
+    font-size: 18px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+    padding: 10px;
+}
+
+.card {
+    background: white;
+    width: auto;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #176b3a;
+    font-size: 23px;
+}
+
+.card h4 {
+    color: #e58a00;
+    font-size: 21px;
+}
+
+.whatsapp-btn {
+    background: #16833f;
+    color: white;
+    border-radius: 25px;
+    padding: 12px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 5px;
+    }
+
+    .card {
+        padding: 10px;
+    }
+
+    .card img {
+        height: 130px;
+    }
+}
+
+
+
+
+
+
+
+
+

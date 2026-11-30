@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Dairy | Fresh & Pure</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8fff8;
+            color: #333;
+        }
+
+        header {
+            background: #176b38;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        header p {
+            margin-top: 8px;
+        }
+
+        nav {
+            background: #10552c;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 45px 15px;
+            background: #e7f6e9;
+        }
+
+        .hero h2 {
+            color: #176b38;
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .products {
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        .products h2 {
+            color: #176b38;
+            margin-bottom: 25px;
+        }
+
+        .product-container {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .product {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000015;
+        }
+
+        .product img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product h3 {
+            margin: 15px 0 8px;
+            color: #176b38;
+        }
+
+        .price {
+            color: #16803c;
+            font-size: 21px;
+            font-weight: bold;
+            margin: 12px 0;
+        }
+
+        .order-btn {
+            display: inline-block;
+            background: #16803c;
+            color: white;
+            padding: 11px 20px;
+            border-radius: 7px;
+            text-decoration: none;
+            margin-top: 8px;
+        }
+
+        .order-btn:hover {
+            background: #10552c;
+        }
+
+        .about {
+            background: #e7f6e9;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .about h2 {
+            color: #176b38;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: #10552c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 26px;
+            }
+
+            nav a {
+                margin: 0 6px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🥛 Abhishek Dairy</h1>
+        <p>Fresh, Pure & Natural Dairy Products</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Welcome to Abhishek Dairy</h2>
+        <p>Enjoy Fresh Milk, Pure Ghee, Paneer & Curd.</p>
+    </section>
+
+    <section class="products" id="products">
+        <h2>Our Products</h2>
+
+        <div class="product-container">
+
+            <div class="product">
+                <img src="milk.jpg" alt="Fresh Milk">
+                <h3>Fresh Milk</h3>
+                <p>Fresh and pure milk.</p>
+                <p class="price">₹70 / लीटर</p>
+                <a class="order-btn" href="https://wa.me/91YOURNUMBER?text=I%20want%20Fresh%20Milk">
+                    Order Now
+                </a>
+            </div>
+
+            <div class="product">
+                <img src="ghee.jpg" alt="Desi Ghee">
+                <h3>Desi Ghee</h3>
+                <p>Pure and natural desi ghee.</p>
+                <p class="price">₹850 / किलो</p>
+                <a class="order-btn" href="https://wa.me/91YOURNUMBER?text=I%20want%20Desi%20Ghee">
+                    Order Now
+                </a>
+            </div>
+
+            <div class="product">
+                <img src="paneer.jpg" alt="Fresh Paneer">
+                <h3>Fresh Paneer</h3>
+                <p>Soft and fresh paneer.</p>
+                <p class="price">₹400 / किलो</p>
+                <a class="order-btn" href="https://wa.me/91YOURNUMBER?text=I%20want%20Fresh%20Paneer">
+                    Order Now
+                </a>
+            </div>
+
+            <div class="product">
+                <img src="curd.jpg" alt="Fresh Curd">
+                <h3>Fresh Curd</h3>
+                <p>Fresh and creamy curd.</p>
+                <p class="price">₹100 / किलो</p>
+                <a class="order-btn" href="https://wa.me/91YOURNUMBER?text=I%20want%20Fresh%20Curd">
+                    Order Now
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Abhishek Dairy</h2>
+        <p>Our goal is to provide fresh, pure and quality dairy products to every customer.</p>
+    </section>
+
+    <footer id="contact">
+        <h3>Abhishek Dairy</h3>
+        <p>Thank you for choosing us!</p>
+        <p>Freshness You Can Trust ❤️</p>
+    </footer>
+
+</body>
+</html>
